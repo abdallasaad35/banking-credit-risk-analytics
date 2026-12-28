@@ -1,0 +1,21 @@
+// Status
+Clients Status = SUM('Status'[N_clients])
+Defaults Status = SUM('Status'[N_defaults])
+Rate Status = DIVIDE(SUM('Status'[N_defaults]),SUM('Status'[N_clients]))
+Share Status = DIVIDE(SUM('Status'[N_defaults]),CALCULATE(SUM('Status'[N_defaults]),ALL('Status')))
+Limits Status = SUM('Status'[N_limits_ntd])
+Limit share Status = DIVIDE(SUM('Status'[N_flagged_ntd]),SUM('Status'[N_limits_ntd]))
+// Transition
+Clients Transition = SUM('Transition'[N_clients])
+Defaults Transition = SUM('Transition'[N_defaults])
+Rate Transition = DIVIDE(SUM('Transition'[N_defaults]),SUM('Transition'[N_clients]))
+Share Transition = DIVIDE(SUM('Transition'[N_defaults]),CALCULATE(SUM('Transition'[N_defaults]),ALL('Transition')))
+Limits Transition = SUM('Transition'[N_limits_ntd])
+Limit share Transition = DIVIDE(SUM('Transition'[N_flagged_ntd]),SUM('Transition'[N_limits_ntd]))
+// Frequency
+Clients Frequency = SUM('Frequency'[N_clients])
+Defaults Frequency = SUM('Frequency'[N_defaults])
+Rate Frequency = DIVIDE(SUM('Frequency'[N_defaults]),SUM('Frequency'[N_clients]))
+Share Frequency = DIVIDE(SUM('Frequency'[N_defaults]),CALCULATE(SUM('Frequency'[N_defaults]),ALL('Frequency')))
+Limits Frequency = SUM('Frequency'[N_limits_ntd])
+Limit share Frequency = DIVIDE(SUM('Frequency'[N_flagged_ntd]),SUM('Frequency'[N_limits_ntd]))

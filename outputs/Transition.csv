@@ -1,0 +1,5 @@
+segment,clients,defaults,limits_ntd,flagged_ntd
+1 | Neither month,24599,3514,4446133680,542597680
+2 | August only,2271,945,242550000,87480000
+3 | September only,991,651,116540000,75020000
+4 | Both months,2139,1526,219306000,158310000

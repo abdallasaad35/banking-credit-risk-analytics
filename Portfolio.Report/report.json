@@ -1,0 +1,253 @@
+{
+  "config": "{\"version\": \"5.68\", \"themeCollection\": {}, \"activeSectionIndex\": 0, \"settings\": {\"useStylableVisualContainerHeader\": true}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [],
+  "sections": [
+    {
+      "name": "ReportSection0",
+      "displayName": "01   September 2005",
+      "ordinal": 0,
+      "width": 1280,
+      "height": 720,
+      "displayOption": 1,
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 10,
+          "z": 0,
+          "width": 304,
+          "height": 100,
+          "tabOrder": 0,
+          "config": "{\"name\": \"096e42d045965ef8bd51\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 10, \"z\": 0, \"width\": 304, \"height\": 100, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Status.Clients Status\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Status\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Clients Status\"}, \"Name\": \"Status.Clients Status\", \"NativeReferenceName\": \"Clients Status\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Clients'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#026965'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"27D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 331,
+          "y": 10,
+          "z": 1,
+          "width": 304,
+          "height": 100,
+          "tabOrder": 1,
+          "config": "{\"name\": \"8b659f26fd28574e90ee\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 331, \"y\": 10, \"z\": 1, \"width\": 304, \"height\": 100, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Status.Defaults Status\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Status\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Defaults Status\"}, \"Name\": \"Status.Defaults Status\", \"NativeReferenceName\": \"Defaults Status\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Defaults'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#026965'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"27D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 646,
+          "y": 10,
+          "z": 2,
+          "width": 304,
+          "height": 100,
+          "tabOrder": 2,
+          "config": "{\"name\": \"2c47452f881d5c5a8f5d\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 10, \"z\": 2, \"width\": 304, \"height\": 100, \"tabOrder\": 2}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Status.Rate Status\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Status\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Rate Status\"}, \"Name\": \"Status.Rate Status\", \"NativeReferenceName\": \"Rate Status\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Default rate'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#026965'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"27D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 961,
+          "y": 10,
+          "z": 3,
+          "width": 304,
+          "height": 100,
+          "tabOrder": 3,
+          "config": "{\"name\": \"17498821c74f53fca4b9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 961, \"y\": 10, \"z\": 3, \"width\": 304, \"height\": 100, \"tabOrder\": 3}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Status.Limit share Status\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Status\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Limit share Status\"}, \"Name\": \"Status.Limit share Status\", \"NativeReferenceName\": \"Limit share Status\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Limit share in default'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#026965'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"27D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 120,
+          "z": 4,
+          "width": 618,
+          "height": 240,
+          "tabOrder": 4,
+          "config": "{\"name\": \"20c81f0f19d6552f8e74\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 120, \"z\": 4, \"width\": 618, \"height\": 240, \"tabOrder\": 4}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Status.segment\"}], \"Y\": [{\"queryRef\": \"Status.Rate Status\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Status\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"segment\"}, \"Name\": \"Status.segment\", \"NativeReferenceName\": \"segment\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Rate Status\"}, \"Name\": \"Status.Rate Status\", \"NativeReferenceName\": \"Rate Status\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"segment\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Next-month default rate within each group'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"dataPoint\": [{\"properties\": {\"defaultColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#007971'\"}}}}}}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"categoryAxis\": [{\"properties\": {\"axisType\": {\"expr\": {\"Literal\": {\"Value\": \"'categorical'\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 646,
+          "y": 120,
+          "z": 5,
+          "width": 618,
+          "height": 240,
+          "tabOrder": 5,
+          "config": "{\"name\": \"6d6ec3a7c280560b80c9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 120, \"z\": 5, \"width\": 618, \"height\": 240, \"tabOrder\": 5}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Status.segment\"}], \"Y\": [{\"queryRef\": \"Status.Share Status\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Status\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"segment\"}, \"Name\": \"Status.segment\", \"NativeReferenceName\": \"segment\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Share Status\"}, \"Name\": \"Status.Share Status\", \"NativeReferenceName\": \"Share Status\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"segment\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Share of all 6,636 defaults'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"dataPoint\": [{\"properties\": {\"defaultColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#B14B29'\"}}}}}}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"categoryAxis\": [{\"properties\": {\"axisType\": {\"expr\": {\"Literal\": {\"Value\": \"'categorical'\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 370,
+          "z": 6,
+          "width": 1248,
+          "height": 340,
+          "tabOrder": 6,
+          "config": "{\"name\": \"63025c28e9145103a66e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 370, \"z\": 6, \"width\": 1248, \"height\": 340, \"tabOrder\": 6}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"Status.segment\"}, {\"queryRef\": \"Status.Clients Status\"}, {\"queryRef\": \"Status.Defaults Status\"}, {\"queryRef\": \"Status.Rate Status\"}, {\"queryRef\": \"Status.Share Status\"}, {\"queryRef\": \"Status.Limits Status\"}, {\"queryRef\": \"Status.Limit share Status\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Status\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"segment\"}, \"Name\": \"Status.segment\", \"NativeReferenceName\": \"segment\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Clients Status\"}, \"Name\": \"Status.Clients Status\", \"NativeReferenceName\": \"Clients Status\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Defaults Status\"}, \"Name\": \"Status.Defaults Status\", \"NativeReferenceName\": \"Defaults Status\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Rate Status\"}, \"Name\": \"Status.Rate Status\", \"NativeReferenceName\": \"Rate Status\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Share Status\"}, \"Name\": \"Status.Share Status\", \"NativeReferenceName\": \"Share Status\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Limits Status\"}, \"Name\": \"Status.Limits Status\", \"NativeReferenceName\": \"Limits Status\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Limit share Status\"}, \"Name\": \"Status.Limit share Status\", \"NativeReferenceName\": \"Limit share Status\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'September repayment code   /   Taiwan  \\u2022  limits in NT$, not losses'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"values\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"columnHeaders\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}}}], \"grid\": [{\"properties\": {\"rowPadding\": {\"expr\": {\"Literal\": {\"Value\": \"2D\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        }
+      ],
+      "filters": "[]",
+      "config": "{\"objects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#EAF1F4'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}"
+    },
+    {
+      "name": "ReportSection1",
+      "displayName": "02   August to September",
+      "ordinal": 1,
+      "width": 1280,
+      "height": 720,
+      "displayOption": 1,
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 10,
+          "z": 0,
+          "width": 304,
+          "height": 100,
+          "tabOrder": 0,
+          "config": "{\"name\": \"c796882f8caf5185b0b0\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 10, \"z\": 0, \"width\": 304, \"height\": 100, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Transition.Clients Transition\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Transition\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Clients Transition\"}, \"Name\": \"Transition.Clients Transition\", \"NativeReferenceName\": \"Clients Transition\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Clients'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#026965'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"27D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 331,
+          "y": 10,
+          "z": 1,
+          "width": 304,
+          "height": 100,
+          "tabOrder": 1,
+          "config": "{\"name\": \"7b68754be5e652439d7d\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 331, \"y\": 10, \"z\": 1, \"width\": 304, \"height\": 100, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Transition.Defaults Transition\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Transition\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Defaults Transition\"}, \"Name\": \"Transition.Defaults Transition\", \"NativeReferenceName\": \"Defaults Transition\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Defaults'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#026965'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"27D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 646,
+          "y": 10,
+          "z": 2,
+          "width": 304,
+          "height": 100,
+          "tabOrder": 2,
+          "config": "{\"name\": \"548f903de2365874b202\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 10, \"z\": 2, \"width\": 304, \"height\": 100, \"tabOrder\": 2}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Transition.Rate Transition\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Transition\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Rate Transition\"}, \"Name\": \"Transition.Rate Transition\", \"NativeReferenceName\": \"Rate Transition\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Default rate'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#026965'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"27D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 961,
+          "y": 10,
+          "z": 3,
+          "width": 304,
+          "height": 100,
+          "tabOrder": 3,
+          "config": "{\"name\": \"a343bb589fec5765ad72\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 961, \"y\": 10, \"z\": 3, \"width\": 304, \"height\": 100, \"tabOrder\": 3}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Transition.Limit share Transition\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Transition\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Limit share Transition\"}, \"Name\": \"Transition.Limit share Transition\", \"NativeReferenceName\": \"Limit share Transition\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Limit share in default'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#026965'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"27D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 120,
+          "z": 4,
+          "width": 618,
+          "height": 240,
+          "tabOrder": 4,
+          "config": "{\"name\": \"1a8f39623c3b5e7093a8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 120, \"z\": 4, \"width\": 618, \"height\": 240, \"tabOrder\": 4}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Transition.segment\"}], \"Y\": [{\"queryRef\": \"Transition.Rate Transition\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Transition\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"segment\"}, \"Name\": \"Transition.segment\", \"NativeReferenceName\": \"segment\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Rate Transition\"}, \"Name\": \"Transition.Rate Transition\", \"NativeReferenceName\": \"Rate Transition\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"segment\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Next-month default rate within each group'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"dataPoint\": [{\"properties\": {\"defaultColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#007971'\"}}}}}}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"categoryAxis\": [{\"properties\": {\"axisType\": {\"expr\": {\"Literal\": {\"Value\": \"'categorical'\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 646,
+          "y": 120,
+          "z": 5,
+          "width": 618,
+          "height": 240,
+          "tabOrder": 5,
+          "config": "{\"name\": \"9419e878eabd52dd8947\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 120, \"z\": 5, \"width\": 618, \"height\": 240, \"tabOrder\": 5}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Transition.segment\"}], \"Y\": [{\"queryRef\": \"Transition.Share Transition\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Transition\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"segment\"}, \"Name\": \"Transition.segment\", \"NativeReferenceName\": \"segment\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Share Transition\"}, \"Name\": \"Transition.Share Transition\", \"NativeReferenceName\": \"Share Transition\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"segment\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Share of all 6,636 defaults'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"dataPoint\": [{\"properties\": {\"defaultColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#B14B29'\"}}}}}}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"categoryAxis\": [{\"properties\": {\"axisType\": {\"expr\": {\"Literal\": {\"Value\": \"'categorical'\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 370,
+          "z": 6,
+          "width": 1248,
+          "height": 340,
+          "tabOrder": 6,
+          "config": "{\"name\": \"c93d81d0ef4f5fc59a07\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 370, \"z\": 6, \"width\": 1248, \"height\": 340, \"tabOrder\": 6}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"Transition.segment\"}, {\"queryRef\": \"Transition.Clients Transition\"}, {\"queryRef\": \"Transition.Defaults Transition\"}, {\"queryRef\": \"Transition.Rate Transition\"}, {\"queryRef\": \"Transition.Share Transition\"}, {\"queryRef\": \"Transition.Limits Transition\"}, {\"queryRef\": \"Transition.Limit share Transition\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Transition\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"segment\"}, \"Name\": \"Transition.segment\", \"NativeReferenceName\": \"segment\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Clients Transition\"}, \"Name\": \"Transition.Clients Transition\", \"NativeReferenceName\": \"Clients Transition\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Defaults Transition\"}, \"Name\": \"Transition.Defaults Transition\", \"NativeReferenceName\": \"Defaults Transition\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Rate Transition\"}, \"Name\": \"Transition.Rate Transition\", \"NativeReferenceName\": \"Rate Transition\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Share Transition\"}, \"Name\": \"Transition.Share Transition\", \"NativeReferenceName\": \"Share Transition\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Limits Transition\"}, \"Name\": \"Transition.Limits Transition\", \"NativeReferenceName\": \"Limits Transition\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Limit share Transition\"}, \"Name\": \"Transition.Limit share Transition\", \"NativeReferenceName\": \"Limit share Transition\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Months with code 2+ in August and September   /   Taiwan  \\u2022  limits in NT$, not losses'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"values\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"columnHeaders\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}}}], \"grid\": [{\"properties\": {\"rowPadding\": {\"expr\": {\"Literal\": {\"Value\": \"2D\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        }
+      ],
+      "filters": "[]",
+      "config": "{\"objects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#EAF1F4'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}"
+    },
+    {
+      "name": "ReportSection2",
+      "displayName": "03   Six-month history",
+      "ordinal": 2,
+      "width": 1280,
+      "height": 720,
+      "displayOption": 1,
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 10,
+          "z": 0,
+          "width": 304,
+          "height": 100,
+          "tabOrder": 0,
+          "config": "{\"name\": \"378e5e91b2145559862a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 10, \"z\": 0, \"width\": 304, \"height\": 100, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Frequency.Clients Frequency\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Frequency\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Clients Frequency\"}, \"Name\": \"Frequency.Clients Frequency\", \"NativeReferenceName\": \"Clients Frequency\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Clients'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#026965'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"27D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 331,
+          "y": 10,
+          "z": 1,
+          "width": 304,
+          "height": 100,
+          "tabOrder": 1,
+          "config": "{\"name\": \"d9e6db3dea095f5a9b24\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 331, \"y\": 10, \"z\": 1, \"width\": 304, \"height\": 100, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Frequency.Defaults Frequency\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Frequency\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Defaults Frequency\"}, \"Name\": \"Frequency.Defaults Frequency\", \"NativeReferenceName\": \"Defaults Frequency\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Defaults'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#026965'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"27D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 646,
+          "y": 10,
+          "z": 2,
+          "width": 304,
+          "height": 100,
+          "tabOrder": 2,
+          "config": "{\"name\": \"bc10fb6137325359bc2b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 10, \"z\": 2, \"width\": 304, \"height\": 100, \"tabOrder\": 2}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Frequency.Rate Frequency\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Frequency\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Rate Frequency\"}, \"Name\": \"Frequency.Rate Frequency\", \"NativeReferenceName\": \"Rate Frequency\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Default rate'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#026965'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"27D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 961,
+          "y": 10,
+          "z": 3,
+          "width": 304,
+          "height": 100,
+          "tabOrder": 3,
+          "config": "{\"name\": \"991db52dcaca5f53aba8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 961, \"y\": 10, \"z\": 3, \"width\": 304, \"height\": 100, \"tabOrder\": 3}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Frequency.Limit share Frequency\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Frequency\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Limit share Frequency\"}, \"Name\": \"Frequency.Limit share Frequency\", \"NativeReferenceName\": \"Limit share Frequency\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Limit share in default'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#026965'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"27D\"}}}, \"labelDisplayUnits\": {\"expr\": {\"Literal\": {\"Value\": \"1D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 120,
+          "z": 4,
+          "width": 618,
+          "height": 240,
+          "tabOrder": 4,
+          "config": "{\"name\": \"b37f59c782cc5913a22e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 120, \"z\": 4, \"width\": 618, \"height\": 240, \"tabOrder\": 4}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Frequency.segment\"}], \"Y\": [{\"queryRef\": \"Frequency.Rate Frequency\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Frequency\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"segment\"}, \"Name\": \"Frequency.segment\", \"NativeReferenceName\": \"segment\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Rate Frequency\"}, \"Name\": \"Frequency.Rate Frequency\", \"NativeReferenceName\": \"Rate Frequency\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"segment\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Next-month default rate within each group'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"dataPoint\": [{\"properties\": {\"defaultColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#007971'\"}}}}}}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"categoryAxis\": [{\"properties\": {\"axisType\": {\"expr\": {\"Literal\": {\"Value\": \"'categorical'\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 646,
+          "y": 120,
+          "z": 5,
+          "width": 618,
+          "height": 240,
+          "tabOrder": 5,
+          "config": "{\"name\": \"b1a242637a5b5615824c\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 646, \"y\": 120, \"z\": 5, \"width\": 618, \"height\": 240, \"tabOrder\": 5}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Frequency.segment\"}], \"Y\": [{\"queryRef\": \"Frequency.Share Frequency\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Frequency\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"segment\"}, \"Name\": \"Frequency.segment\", \"NativeReferenceName\": \"segment\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Share Frequency\"}, \"Name\": \"Frequency.Share Frequency\", \"NativeReferenceName\": \"Share Frequency\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"segment\"}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Share of all 6,636 defaults'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"dataPoint\": [{\"properties\": {\"defaultColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#B14B29'\"}}}}}}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"categoryAxis\": [{\"properties\": {\"axisType\": {\"expr\": {\"Literal\": {\"Value\": \"'categorical'\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        },
+        {
+          "x": 16,
+          "y": 370,
+          "z": 6,
+          "width": 1248,
+          "height": 340,
+          "tabOrder": 6,
+          "config": "{\"name\": \"2069e77c13565abfb407\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 370, \"z\": 6, \"width\": 1248, \"height\": 340, \"tabOrder\": 6}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"Frequency.segment\"}, {\"queryRef\": \"Frequency.Clients Frequency\"}, {\"queryRef\": \"Frequency.Defaults Frequency\"}, {\"queryRef\": \"Frequency.Rate Frequency\"}, {\"queryRef\": \"Frequency.Share Frequency\"}, {\"queryRef\": \"Frequency.Limits Frequency\"}, {\"queryRef\": \"Frequency.Limit share Frequency\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"Frequency\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"segment\"}, \"Name\": \"Frequency.segment\", \"NativeReferenceName\": \"segment\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Clients Frequency\"}, \"Name\": \"Frequency.Clients Frequency\", \"NativeReferenceName\": \"Clients Frequency\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Defaults Frequency\"}, \"Name\": \"Frequency.Defaults Frequency\", \"NativeReferenceName\": \"Defaults Frequency\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Rate Frequency\"}, \"Name\": \"Frequency.Rate Frequency\", \"NativeReferenceName\": \"Rate Frequency\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Share Frequency\"}, \"Name\": \"Frequency.Share Frequency\", \"NativeReferenceName\": \"Share Frequency\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Limits Frequency\"}, \"Name\": \"Frequency.Limits Frequency\", \"NativeReferenceName\": \"Limits Frequency\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Limit share Frequency\"}, \"Name\": \"Frequency.Limit share Frequency\", \"NativeReferenceName\": \"Limit share Frequency\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Months with code 2+ from April to September   /   Taiwan  \\u2022  limits in NT$, not losses'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#163856'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"13D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}, \"objects\": {\"values\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}], \"columnHeaders\": [{\"properties\": {\"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}}}], \"grid\": [{\"properties\": {\"rowPadding\": {\"expr\": {\"Literal\": {\"Value\": \"2D\"}}}}}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]"
+        }
+      ],
+      "filters": "[]",
+      "config": "{\"objects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#EAF1F4'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}"
+    }
+  ]
+}

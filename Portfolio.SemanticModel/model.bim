@@ -1,0 +1,256 @@
+{
+  "name": "Portfolio",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "Status",
+        "columns": [
+          {
+            "name": "segment",
+            "sourceColumn": "segment",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "N_clients",
+            "sourceColumn": "clients",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "N_defaults",
+            "sourceColumn": "defaults",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "N_limits_ntd",
+            "sourceColumn": "limits_ntd",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "N_flagged_ntd",
+            "sourceColumn": "flagged_ntd",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "measures": [
+          {
+            "name": "Clients Status",
+            "expression": "SUM('Status'[N_clients])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Defaults Status",
+            "expression": "SUM('Status'[N_defaults])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Rate Status",
+            "expression": "DIVIDE(SUM('Status'[N_defaults]),SUM('Status'[N_clients]))",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Share Status",
+            "expression": "DIVIDE(SUM('Status'[N_defaults]),CALCULATE(SUM('Status'[N_defaults]),ALL('Status')))",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Limits Status",
+            "expression": "SUM('Status'[N_limits_ntd])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Limit share Status",
+            "expression": "DIVIDE(SUM('Status'[N_flagged_ntd]),SUM('Status'[N_limits_ntd]))",
+            "formatString": "0.00%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Status",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "Table.TransformColumnTypes(#table({\"segment\",\"clients\",\"defaults\",\"limits_ntd\",\"flagged_ntd\"},{{\"1 | Code <= 0\",23182,3207,4139923680,470377680},{\"2 | Code 1\",3688,1252,548760000,159700000},{\"3 | Code 2+\",3130,2177,335846000,233330000}}),{{\"segment\",type text},{\"clients\",Int64.Type},{\"defaults\",Int64.Type},{\"limits_ntd\",Int64.Type},{\"flagged_ntd\",Int64.Type}},\"en-US\")"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Transition",
+        "columns": [
+          {
+            "name": "segment",
+            "sourceColumn": "segment",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "N_clients",
+            "sourceColumn": "clients",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "N_defaults",
+            "sourceColumn": "defaults",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "N_limits_ntd",
+            "sourceColumn": "limits_ntd",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "N_flagged_ntd",
+            "sourceColumn": "flagged_ntd",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "measures": [
+          {
+            "name": "Clients Transition",
+            "expression": "SUM('Transition'[N_clients])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Defaults Transition",
+            "expression": "SUM('Transition'[N_defaults])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Rate Transition",
+            "expression": "DIVIDE(SUM('Transition'[N_defaults]),SUM('Transition'[N_clients]))",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Share Transition",
+            "expression": "DIVIDE(SUM('Transition'[N_defaults]),CALCULATE(SUM('Transition'[N_defaults]),ALL('Transition')))",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Limits Transition",
+            "expression": "SUM('Transition'[N_limits_ntd])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Limit share Transition",
+            "expression": "DIVIDE(SUM('Transition'[N_flagged_ntd]),SUM('Transition'[N_limits_ntd]))",
+            "formatString": "0.00%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Transition",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "Table.TransformColumnTypes(#table({\"segment\",\"clients\",\"defaults\",\"limits_ntd\",\"flagged_ntd\"},{{\"1 | Neither month\",24599,3514,4446133680,542597680},{\"2 | August only\",2271,945,242550000,87480000},{\"3 | September only\",991,651,116540000,75020000},{\"4 | Both months\",2139,1526,219306000,158310000}}),{{\"segment\",type text},{\"clients\",Int64.Type},{\"defaults\",Int64.Type},{\"limits_ntd\",Int64.Type},{\"flagged_ntd\",Int64.Type}},\"en-US\")"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Frequency",
+        "columns": [
+          {
+            "name": "segment",
+            "sourceColumn": "segment",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "isHidden": false
+          },
+          {
+            "name": "N_clients",
+            "sourceColumn": "clients",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "N_defaults",
+            "sourceColumn": "defaults",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "N_limits_ntd",
+            "sourceColumn": "limits_ntd",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "N_flagged_ntd",
+            "sourceColumn": "flagged_ntd",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "measures": [
+          {
+            "name": "Clients Frequency",
+            "expression": "SUM('Frequency'[N_clients])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Defaults Frequency",
+            "expression": "SUM('Frequency'[N_defaults])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Rate Frequency",
+            "expression": "DIVIDE(SUM('Frequency'[N_defaults]),SUM('Frequency'[N_clients]))",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Share Frequency",
+            "expression": "DIVIDE(SUM('Frequency'[N_defaults]),CALCULATE(SUM('Frequency'[N_defaults]),ALL('Frequency')))",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Limits Frequency",
+            "expression": "SUM('Frequency'[N_limits_ntd])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Limit share Frequency",
+            "expression": "DIVIDE(SUM('Frequency'[N_flagged_ntd]),SUM('Frequency'[N_limits_ntd]))",
+            "formatString": "0.00%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Frequency",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "Table.TransformColumnTypes(#table({\"segment\",\"clients\",\"defaults\",\"limits_ntd\",\"flagged_ntd\"},{{\"0 months\",21620,2756,4076177680,462327680},{\"1 months\",3494,1126,451606000,132420000},{\"2 months\",1567,680,183206000,72470000},{\"3 months\",1073,588,104750000,56490000},{\"4 months\",711,419,65240000,38320000},{\"5 months\",597,341,51490000,29970000},{\"6 months\",938,726,92060000,71410000}}),{{\"segment\",type text},{\"clients\",Int64.Type},{\"defaults\",Int64.Type},{\"limits_ntd\",Int64.Type},{\"flagged_ntd\",Int64.Type}},\"en-US\")"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
