@@ -6,6 +6,28 @@
 
 ![Default rates and shares by September code](Overview.svg)
 
+## Power BI gallery
+
+Select a page to see the full Power BI Desktop export. Open the project for interactive filters and scrollable tables.
+
+### 01 · September repayment status
+
+The 2+ group had a 69.55% default rate but accounted for just 32.81% of all defaults. A high rate and a large share of cases answer different questions.
+
+[![September repayment status in Power BI](reports/page-1.png)](reports/page-1.png)
+
+### 02 · August to September
+
+Among clients flagged in just one of these two months, the default rate was 65.69% for September only and 41.61% for August only.
+
+[![August to September in Power BI](reports/page-2.png)](reports/page-2.png)
+
+### 03 · Six months of repayment history
+
+Compare the default rate with the number of clients in each group. Only 938 clients met the threshold in all six months.
+
+[![Six months of repayment history in Power BI](reports/page-3.png)](reports/page-3.png)
+
 ## A portfolio review in three questions
 
 1. **September status.** Of 3,130 clients with a repayment code of 2 or above, 2,177 defaulted the next month. That is 69.55% within the group but only 32.81% of all defaults. A report focused exclusively on this group would miss 4,459 defaults. Keep the other groups visible in monthly monitoring.
